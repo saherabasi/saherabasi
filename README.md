@@ -31,19 +31,6 @@ Database Objects	Stored Procedures, Functions, Views, Indexes
 Design	ERD, Normalization
 Performance Tuning	Query Optimization, Index Tuning
 Tools	SQL Server Management Studio (SSMS), Git, GitHub
-💼 Projects
-🏦 Exchange Database Project
-SQL Server Developer
-
-Designed and implemented a complete database for an exchange platform, containing 42+ tables with full relationships and constraints.
-
-Created 47+ Views across 5 different levels (Base, Finance, Management, Analytics, Verification) for data reporting and visualization.
-
-Developed 17+ Stored Procedures for core operations such as currency exchange, loan payments, money transfers, user registration, and account management.
-
-Built 16+ custom Functions (Scalar and Table-valued) for financial calculations, validation, and reporting.
-
-Optimized query performance with 12+ performance Indexes to speed up searches and queries.
 
 🎓 Education
 Bachelor's Degree in Software Engineering – Graduated in 2024
